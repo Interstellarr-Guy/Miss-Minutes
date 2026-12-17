@@ -56,7 +56,7 @@ class MissMinutesClock:
             footer,
             textvariable=self.digital_var,
             font=("Courier New", 20, "bold"),
-            fg="#FBBF24",
+            fg="#FBBF34",
             bg="#221710",
         ).pack(side=tk.LEFT, padx=(0, 14))
 
@@ -68,7 +68,7 @@ class MissMinutesClock:
             font=("Courier New", 10, "bold"),
             fg="#140E0A",
             bg="#F59E0B",
-            activebackground="#FBBF24",
+            activebackground="#FBBF34",
             activeforeground="#140E0A",
             relief=tk.FLAT,
             padx=10,
